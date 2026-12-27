@@ -13,7 +13,7 @@
     "time": 231,
     "timeDay": 258,
     "timeWeek": 202,
-    "timeMonth": 199,
+    "timeMonth": 203,
     "timeYear": 221,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 225,
     "timeDay": 255,
     "timeWeek": 205,
-    "timeMonth": 213,
+    "timeMonth": 217,
     "timeYear": 226,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 199,
     "timeDay": 189,
     "timeWeek": 200,
-    "timeMonth": 221,
+    "timeMonth": 224,
     "timeYear": 197,
     "dailyMinutesDown": {
       "2026-04-16": 93
@@ -60,16 +60,16 @@
     "url": "https://daviscarpentry.com",
     "icon": "https://icons.duckduckgo.com/ip3/daviscarpentry.com.ico",
     "slug": "davis-carpentry",
-    "status": "up",
+    "status": "down",
     "uptime": "97.62%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.45%",
     "time": 244,
     "timeDay": 187,
     "timeWeek": 123,
-    "timeMonth": 140,
+    "timeMonth": 135,
     "timeYear": 216,
     "dailyMinutesDown": {
       "2025-12-28": 28,
@@ -100,7 +100,8 @@
       "2026-05-13": 143,
       "2026-07-10": 311,
       "2026-07-09": 584,
-      "2026-07-11": 54
+      "2026-07-11": 54,
+      "2026-12-27": 0
     }
   },
   {
@@ -117,7 +118,7 @@
     "time": 642,
     "timeDay": 351,
     "timeWeek": 678,
-    "timeMonth": 779,
+    "timeMonth": 774,
     "timeYear": 642,
     "dailyMinutesDown": {
       "2026-05-23": 205,
