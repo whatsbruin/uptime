@@ -60,17 +60,17 @@
     "url": "https://daviscarpentry.com",
     "icon": "https://icons.duckduckgo.com/ip3/daviscarpentry.com.ico",
     "slug": "davis-carpentry",
-    "status": "down",
-    "uptime": "97.61%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "97.36%",
-    "uptimeMonth": "99.39%",
-    "uptimeYear": "97.40%",
-    "time": 243,
-    "timeDay": 286,
-    "timeWeek": 151,
-    "timeMonth": 140,
-    "timeYear": 215,
+    "status": "up",
+    "uptime": "97.53%",
+    "uptimeDay": "67.22%",
+    "uptimeWeek": "92.68%",
+    "uptimeMonth": "98.32%",
+    "uptimeYear": "97.31%",
+    "time": 242,
+    "timeDay": 178,
+    "timeWeek": 142,
+    "timeMonth": 138,
+    "timeYear": 214,
     "dailyMinutesDown": {
       "2026-01-11": 89,
       "2026-01-13": 27,
@@ -100,7 +100,7 @@
       "2026-07-09": 584,
       "2026-07-11": 54,
       "2026-12-27": 266,
-      "2027-01-01": 0
+      "2027-01-01": 472
     }
   },
   {
